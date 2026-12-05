@@ -85,6 +85,9 @@ namespace MoviesAPI.Controllers
                 splitOn: "Id,Id,Id,Id,UserId" // specify what column to split on (Id is the default)
                 );
 
+            if (movie == null)
+                return NotFound();
+
             return Ok(movie);
         }
     }
